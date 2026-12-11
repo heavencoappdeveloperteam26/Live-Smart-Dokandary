@@ -16,6 +16,8 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools, platforms;android-35, build-tools;35.0.0'
       - name: Install Capacitor
         working-directory: android
         run: |
@@ -33,3 +35,4 @@ jobs:
         with:
           name: Live-Smart-Dokandary-Android-APK
           path: android/android/app/build/outputs/apk/debug/*.apk
+
